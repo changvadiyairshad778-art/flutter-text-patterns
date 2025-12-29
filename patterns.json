@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "name": "Abstract",
+      "patterns": [
+        {
+          "id": "abs_001",
+          "name": "Geometric Lines",
+          "url": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=100"
+        },
+        {
+          "id": "abs_002",
+          "name": "Zigzag Pattern",
+          "url": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=100"
+        },
+        {
+          "id": "abs_003",
+          "name": "Hexagon Grid",
+          "url": "https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1553356084-58ef4a67b2a7?w=100"
+        }
+      ]
+    },
+    {
+      "name": "Nature",
+      "patterns": [
+        {
+          "id": "nat_001",
+          "name": "Marble Texture",
+          "url": "https://images.unsplash.com/photo-1564951434112-64d74cc2a2d7?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1564951434112-64d74cc2a2d7?w=100"
+        },
+        {
+          "id": "nat_002",
+          "name": "Wood Grain",
+          "url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=100"
+        },
+        {
+          "id": "nat_003",
+          "name": "Stone Wall",
+          "url": "https://images.unsplash.com/photo-1506792006437-256b665541e2?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1506792006437-256b665541e2?w=100"
+        }
+      ]
+    },
+    {
+      "name": "Vintage",
+      "patterns": [
+        {
+          "id": "vin_001",
+          "name": "Old Paper",
+          "url": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=100"
+        },
+        {
+          "id": "vin_002",
+          "name": "Grunge Wall",
+          "url": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=100"
+        }
+      ]
+    },
+    {
+      "name": "Modern",
+      "patterns": [
+        {
+          "id": "mod_001",
+          "name": "Neon Lights",
+          "url": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=100"
+        },
+        {
+          "id": "mod_002",
+          "name": "Digital Grid",
+          "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=100"
+        },
+        {
+          "id": "mod_003",
+          "name": "Holographic",
+          "url": "https://images.unsplash.com/photo-1556139954-ec19cce61d61?w=400",
+          "thumbnail": "https://images.unsplash.com/photo-1556139954-ec19cce61d61?w=100"
+        }
+      ]
+    }
+  ]
+}
